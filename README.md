@@ -19,7 +19,6 @@ Six AI-augmented, multi-phase audit pipelines — one per major web3 attack surf
 
 | Tool | Attack surface |
 |---|---|
-| **Krait** | Solidity / EVM smart contracts |
 | **Taipan** | Rust contracts (Solana/Anchor, Arbitrum Stylus, NEAR, CosmWasm, ink!) |
 | **Bullsnake** | Go blockchain infrastructure (consensus clients, Cosmos-SDK, bridges, relayers) |
 | **Boomslang** | Off-chain TypeScript in the web3 trust path (wallet SDKs, signing tools) |
