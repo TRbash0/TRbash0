@@ -7,7 +7,7 @@ Self-taught security researcher in Turkey (UTC+3). I build AI-assisted audit pip
 ## Reports
 
 - **marginfi** (Rust, Solana lending): the team opened [issue #682](https://github.com/0dotxyz/marginfi-v2/issues/682) from my report and merged the fix in October 2026 ([#717](https://github.com/0dotxyz/marginfi-v2/pull/717)). They rated it informational.
-- Other reports are waiting for a decision, so I don't share their details yet.
+- Due to a non-disclosure agreement, I am not yet sharing the details of the other reports.
 
 ## Tools
 
