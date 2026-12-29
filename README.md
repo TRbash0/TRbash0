@@ -2,7 +2,20 @@
 
 **Security researcher and security tooling engineer**
 
-Self-taught security researcher in Turkey (UTC+3). I build AI-assisted audit pipelines for Rust, Go, Solidity,TypeScript, supply-chain and shell code, run them on the source code of production protocols, and try to disprove what they flag before anything gets reported.
+Self-taught security researcher in Turkey (UTC+3). I build AI-assisted audit pipelines for Rust, Go, Solidity, TypeScript, supply-chain and shell code, run them on the source code of production protocols, and try to disprove what they flag before anything gets reported.
+
+**I'm looking for** remote work in Web3 security, full-time or contract: audit tooling, review of contracts, protocols and node software, or triage of reports. I'm happy to start with a small paid trial.
+
+## Open source
+
+**[Basilisk](https://github.com/TRbash0/basilisk)** limits how fast value can leave a DeFi protocol. A withdrawal within the limit is instant and the excess waits, so a theft can still be taken back. It consists of Solidity contracts, a TypeScript SDK, a Go watcher and a Rust core, all tested against one specification. Written mostly with Claude Code; not audited, not deployed.
+
+<a href="https://github.com/TRbash0/basilisk">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TRbash0/basilisk/main/docs/img/theft-dark.svg">
+  <img src="https://raw.githubusercontent.com/TRbash0/basilisk/main/docs/img/theft-light.svg" width="700" alt="Tokens a thief holds after an attack: all 10,000 without Basilisk, 1,000 with it. If nobody reacts, the rest follows after 24 hours.">
+</picture>
+</a>
 
 ## Reports
 
